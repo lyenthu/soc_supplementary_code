@@ -172,4 +172,4 @@ three or four decimal places, with the largest per-cell differences in MaxE
 ## 8. License and contact
 
 Released for peer review. Please contact the corresponding author
-(chenkang@zzife.edu.cn) for reuse beyond review purposes.
+for reuse beyond review purposes.
